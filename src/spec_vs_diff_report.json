@@ -1,0 +1,24 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T04:43:18.570Z",
+  "summary": "REQ-1 and REQ-2 appear implemented: the custom domain is set via a CNAME file, and the Valentine prompt heading is described as updated to include “ammu” before the question. However, there is an unrequested backend change that replaces backend/main.mo with an empty actor, which may be unintended.",
+  "missing_requirements": [],
+  "hallucinated_features": [
+    {
+      "description": "Backend logic replaced with an empty Motoko actor (potentially removing existing backend behavior).",
+      "reason": "BuildRequest did not request any backend changes; it only constrained the backend to remain a single actor and stated the app should remain usable without backend calls. Replacing backend/main.mo with `actor {};` appears to be an unrequested change and may remove existing functionality.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/public/CNAME",
+    "frontend/src/App.tsx",
+    "project_state.json"
+  ]
+}

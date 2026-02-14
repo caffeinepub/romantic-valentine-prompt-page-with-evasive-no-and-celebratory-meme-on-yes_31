@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Minimal Motoko actor with no methods defined.",
+  "feature_evidence.json": "Feature evidence report listing Valentine heading update and custom domain publishing, mapping each to related frontend files.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing key frontend files including App component, hooks, styles, and domain config.",
+  "frontend/index.css": "Tailwind base setup defining color variables, dark mode overrides, and global element styles.",
+  "frontend/index.html": "Basic HTML entry point loading the React app via main.tsx.",
+  "frontend/public/CNAME": "CNAME file specifying the custom domain roposal-page-with-dodging-no-b.",
+  "frontend/src/App.tsx": "Main Valentine app component with evasive No button and success-state meme after acceptance.",
+  "frontend/src/hooks/useActor.ts": "Hook creating and updating an authenticated or anonymous backend actor tied to Internet Identity.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Hook that computes and updates randomized screen positions for an evasive No button.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity provider and hook managing login, stored identities, and auth state.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file exporting nothing, as no backend queries are used.",
+  "frontend/src/index.css": "Global theme and animation styles using romantic color variables, heart background, typography, and custom utilities.",
+  "frontend/src/main.tsx": "React entry point wiring QueryClient, InternetIdentityProvider, and rendering the App component.",
+  "frontend/tailwind.config.js": "Configures TailwindCSS with custom colors, animations, container settings, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Stores project metadata including feature requests, domain issues, and instructions to update the Valentine page heading and publish under a specific domain."
+}

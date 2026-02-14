@@ -1,0 +1,54 @@
+{
+  "kind": "build_request",
+  "title": "Publish app to domain and update prompt text to include “ammu”",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the main prompt heading on the Valentine page to display “ammu” before the existing question “Will you be my Valentine?” (e.g., render as “ammu Will you be my Valentine?” or “ammu, Will you be my Valentine?”), ensuring the resulting user-facing heading is in English aside from the name “ammu”.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-project-state-1"
+        ],
+        "quotes": [
+          "Summary: Valentine-themed prompt page; update text to display “ammu” before “will you be my valentine,”"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the initial (pre-acceptance) screen, the large H1 currently showing “Will you be my Valentine?” is updated to include “ammu” before the question.",
+        "No other user-facing strings are changed unintentionally (e.g., “Good choice”, button labels, footer text remain the same)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Publish/go live using the domain name exactly: roposal-page-with-dodging-no-b.",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-user-1"
+        ],
+        "quotes": [
+          "roposal-page-with-dodging-no-b"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app is published using the domain roposal-page-with-dodging-no-b.",
+        "The domain used contains only letters, numbers, and hyphens and is between 5–50 characters (confirming it meets the platform constraints)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Backend must remain a single Motoko actor in backend/main.mo (no additional backend services).",
+    "Do not edit files under frontend immutablePaths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui (compose instead)."
+  ],
+  "nonGoals": [
+    "Do not add new gameplay/interaction beyond the existing evasive “No” button and “Yes” acceptance flow.",
+    "Do not introduce new authentication flows beyond existing Internet Identity integration.",
+    "Do not add or change backend persistence; the app should remain usable without backend calls."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

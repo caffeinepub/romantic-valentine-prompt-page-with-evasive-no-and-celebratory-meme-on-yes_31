@@ -1,0 +1,37 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Valentine heading text and configure publish domain",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Update the Valentine page main prompt heading to prepend the name “ammu” before the existing English question.",
+      "acceptanceCriteria": [
+        "On the initial (pre-acceptance) screen, the large H1 currently showing “Will you be my Valentine?” is updated to include “ammu” before the question.",
+        "No other user-facing strings are changed unintentionally (e.g., “Good choice”, button labels, footer text remain the same)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Change only the pre-acceptance H1 text so it renders as “ammu … Will you be my Valentine?” (keeping the rest of the UI strings unchanged)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Prepare the frontend for going live under the domain roposal-page-with-dodging-no-b.",
+      "acceptanceCriteria": [
+        "The app is published using the domain roposal-page-with-dodging-no-b.",
+        "The domain used contains only letters, numbers, and hyphens and is between 5–50 characters (confirming it meets the platform constraints)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/CNAME",
+          "operation": "create",
+          "description": "Add a CNAME file containing exactly: roposal-page-with-dodging-no-b (no trailing punctuation), to support publishing under the requested domain name."
+        }
+      ]
+    }
+  ]
+}

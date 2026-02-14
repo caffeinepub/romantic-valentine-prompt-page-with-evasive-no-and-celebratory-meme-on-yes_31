@@ -1,0 +1,51 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T04:43:18.573Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Update the main prompt heading on the Valentine page to display “ammu” before the existing question “Will you be my Valentine?” (e.g., render as “ammu Will you be my Valentine?” or “ammu, Will you be my Valentine?”), ensuring the resulting user-facing heading is in English aside from the name “ammu”.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Publish/go live using the domain name exactly: roposal-page-with-dodging-no-b.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/CNAME"
+        ],
+        "matchedFiles": [
+          "frontend/public/CNAME"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/CNAME",
+    "frontend/src/App.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

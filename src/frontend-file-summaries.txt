@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main Valentine's Day page component with two states: initial prompt showing \"ammu Will you be my Valentine?\" with Yes/No buttons (where No evades interaction) and success state showing meme and \"Good choice\" message with romantic animations and hearts.",
+  "frontend/src/hooks/useEvasiveNoButton.ts": "Custom React hook that manages the \"No\" button's dynamic position, moving it to random safe coordinates when pointer enters or touch/pointer-down events occur, ensuring it cannot be clicked.",
+  "frontend/src/hooks/useQueries.ts": "Minimal placeholder file for React Query hooks; intentionally empty as this Valentine page requires no backend queries.",
+  "frontend/src/index.css": "Global styles defining romantic pink/white OKLCH color palette, heart-pattern background image, custom animations (fadeIn, slideIn, zoomIn), and typography using Georgia serif for headings.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with romantic color tokens (primary, accent, light, medium, muted) mapped to CSS variables, larger border radius (1.5rem), and custom animation support.",
+  "frontend/public/CNAME": "Domain configuration file containing the custom domain name for publishing the app."
+}
